@@ -1,0 +1,1609 @@
+.class public final Lnid;
+.super Ljava/lang/Object;
+.source "PG"
+
+
+# instance fields
+.field public final a:Ljava/util/List;
+
+.field public final b:Ljava/util/List;
+
+.field public final c:Ljava/util/List;
+
+.field public final d:Ljava/util/List;
+
+
+# direct methods
+.method public constructor <init>(Lnrz;)V
+    .locals 1
+
+    goto/32 :goto_4
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_0
+    return-void
+
+    nop
+
+    nop
+
+    :goto_1
+    invoke-interface {p1}, Lnrz;->p()Ljava/util/List;
+
+    move-result-object v0
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_8
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_2
+    invoke-interface {p1}, Lnrz;->n()Ljava/util/List;
+
+    move-result-object v0
+
+    nop
+
+    nop
+
+    goto/32 :goto_3
+
+    nop
+
+    nop
+
+    :goto_3
+    iput-object v0, p0, Lnid;->c:Ljava/util/List;
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_5
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    goto/32 :goto_7
+
+    nop
+
+    nop
+
+    :goto_5
+    invoke-interface {p1}, Lnrz;->q()Ljava/util/List;
+
+    move-result-object p1
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_9
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_6
+    iput-object v0, p0, Lnid;->a:Ljava/util/List;
+
+    nop
+
+    goto/32 :goto_1
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_7
+    invoke-interface {p1}, Lnrz;->o()Ljava/util/List;
+
+    move-result-object v0
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_6
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_8
+    iput-object v0, p0, Lnid;->b:Ljava/util/List;
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_2
+
+    nop
+
+    nop
+
+    :goto_9
+    iput-object p1, p0, Lnid;->d:Ljava/util/List;
+
+    nop
+
+    nop
+
+    goto/32 :goto_0
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+.end method
+
+
+# virtual methods
+.method final a(Lngi;Lngi;)Lngi;
+    .locals 3
+
+    const v0, 0xd
+
+    const v1, 0x1
+
+    add-int v0, v0, v1
+
+    rem-int v0, v0, v1
+
+    if-gtz v0, :cond_0
+
+    goto/32 :goto_4f
+
+    :cond_0
+    :goto_0
+    goto/32 :goto_f
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_1
+    check-cast v1, Lnnb;
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_18
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_2
+    return-object p1
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_3
+    iget-object v1, p0, Lnid;->b:Ljava/util/List;
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_3b
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_4
+    goto/16 :goto_38
+
+    nop
+
+    nop
+
+    :goto_5
+    goto/32 :goto_37
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_6
+    invoke-interface {p1}, Lngi;->d()Ljava/lang/Integer;
+
+    move-result-object v1
+
+    nop
+
+    goto/32 :goto_3d
+
+    nop
+
+    nop
+
+    :goto_7
+    invoke-interface {p2}, Lngi;->c()Ljava/lang/Integer;
+
+    move-result-object v1
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_8
+    goto/32 :goto_46
+
+    nop
+
+    nop
+
+    :goto_9
+    sget-object v2, Lnic;->b:[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    nop
+
+    goto/32 :goto_e
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_a
+    move-object v1, p2
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_1
+
+    nop
+
+    nop
+
+    :goto_b
+    iget-object v1, p0, Lnid;->c:Ljava/util/List;
+
+    nop
+
+    nop
+
+    goto/32 :goto_44
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_c
+    iput-object p1, v0, Lnna;->k:[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_41
+
+    nop
+
+    nop
+
+    :goto_d
+    if-nez v1, :cond_1
+
+    nop
+
+    nop
+
+    goto/32 :goto_5
+
+    nop
+
+    :cond_1
+    goto/32 :goto_a
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_e
+    invoke-static {v1, v2}, Ljava/util/Arrays;->equals([Ljava/lang/Object;[Ljava/lang/Object;)Z
+
+    move-result v1
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_30
+
+    nop
+
+    nop
+
+    :goto_f
+    invoke-static {p1}, Lnna;->c(Lngi;)Lnna;
+
+    move-result-object v0
+
+    # PATCH (Xperia 1 VI): if the incoming 3A params leave CONTROL_MODE as -1 ("unchanged"),
+    # take the current state's CONTROL_MODE instead of sending -1 (0xFF) to the HAL.
+    invoke-interface {p1}, Lngi;->a()Ljava/lang/Integer;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    move-result v1
+
+    const/4 v2, -0x1
+
+    if-ne v1, v2, :patch_ctrl_ok
+
+    invoke-interface {p2}, Lngi;->a()Ljava/lang/Integer;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lnna;->a:Ljava/lang/Integer;
+
+    :patch_ctrl_ok
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_2d
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_10
+    goto/32 :goto_8
+
+    nop
+
+    nop
+
+    :goto_11
+    goto/32 :goto_7
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_12
+    goto :goto_15
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_13
+    goto/32 :goto_14
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_14
+    invoke-interface {p2}, Lngi;->b()Ljava/lang/Integer;
+
+    move-result-object v1
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_15
+    goto/32 :goto_24
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_16
+    if-nez v1, :cond_2
+
+    nop
+
+    nop
+
+    goto/32 :goto_26
+
+    nop
+
+    nop
+
+    nop
+
+    :cond_2
+    goto/32 :goto_2c
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_17
+    invoke-interface {v1, v2}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_22
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_18
+    iget-object v1, v1, Lnnb;->d:[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_4
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_19
+    sget-object v2, Lnic;->b:[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    nop
+
+    goto/32 :goto_20
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_1a
+    if-nez v1, :cond_3
+
+    nop
+
+    nop
+
+    goto/32 :goto_3e
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :cond_3
+    goto/32 :goto_6
+
+    nop
+
+    nop
+
+    :goto_1b
+    goto/16 :goto_2f
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_1c
+    goto/32 :goto_2e
+
+    nop
+
+    nop
+
+    :goto_1d
+    invoke-interface {v1, v2}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_1a
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_1e
+    iput-object v1, v0, Lnna;->j:[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    nop
+
+    goto/32 :goto_32
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_1f
+    iput-object v1, v0, Lnna;->d:Ljava/lang/Integer;
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_33
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_20
+    invoke-static {v1, v2}, Ljava/util/Arrays;->equals([Ljava/lang/Object;[Ljava/lang/Object;)Z
+
+    move-result v1
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_16
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_21
+    iget-object p1, p2, Lnnb;->f:[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_25
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_22
+    if-nez v1, :cond_4
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_13
+
+    nop
+
+    :cond_4
+    goto/32 :goto_23
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_23
+    invoke-interface {p1}, Lngi;->b()Ljava/lang/Integer;
+
+    move-result-object v1
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_12
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_24
+    iput-object v1, v0, Lnna;->b:Ljava/lang/Integer;
+
+    nop
+
+    nop
+
+    goto/32 :goto_3
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_25
+    goto/16 :goto_40
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_26
+    goto/32 :goto_3f
+
+    nop
+
+    nop
+
+    :goto_27
+    invoke-interface {v1, v2}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_43
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_28
+    invoke-interface {v1, v2}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    nop
+
+    nop
+
+    goto/32 :goto_45
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_29
+    iput-object v1, v0, Lnna;->i:[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_4a
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_2a
+    move-object v1, p2
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_4b
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_2b
+    invoke-interface {p1}, Lngi;->e()Ljava/lang/Integer;
+
+    move-result-object v1
+
+    nop
+
+    nop
+
+    goto/32 :goto_1b
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_2c
+    check-cast p2, Lnnb;
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_21
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_2d
+    iget-object v1, p0, Lnid;->a:Ljava/util/List;
+
+    nop
+
+    nop
+
+    goto/32 :goto_4c
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_2e
+    invoke-interface {p2}, Lngi;->e()Ljava/lang/Integer;
+
+    move-result-object v1
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_2f
+    goto/32 :goto_4d
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_30
+    if-nez v1, :cond_5
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_35
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :cond_5
+    goto/32 :goto_2a
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_31
+    invoke-interface {p1}, Lngi;->f()[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    move-result-object v1
+
+    nop
+
+    nop
+
+    goto/32 :goto_36
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_32
+    invoke-interface {p1}, Lngi;->h()[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    move-result-object v1
+
+    nop
+
+    goto/32 :goto_19
+
+    nop
+
+    nop
+
+    :goto_33
+    iget-object v1, p0, Lnid;->d:Ljava/util/List;
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_42
+
+    nop
+
+    nop
+
+    :goto_34
+    goto/16 :goto_48
+
+    nop
+
+    :goto_35
+    goto/32 :goto_47
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_36
+    sget-object v2, Lnic;->b:[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    nop
+
+    goto/32 :goto_49
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_37
+    invoke-interface {p1}, Lngi;->f()[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    move-result-object v1
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_38
+    goto/32 :goto_29
+
+    nop
+
+    nop
+
+    :goto_39
+    invoke-interface {p2}, Lngi;->d()Ljava/lang/Integer;
+
+    move-result-object v1
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_3a
+    goto/32 :goto_1f
+
+    nop
+
+    nop
+
+    :goto_3b
+    invoke-interface {p1}, Lngi;->c()Ljava/lang/Integer;
+
+    move-result-object v2
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_28
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_3c
+    invoke-interface {p1}, Lngi;->c()Ljava/lang/Integer;
+
+    move-result-object v1
+
+    nop
+
+    goto/32 :goto_10
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_3d
+    goto :goto_3a
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_3e
+    goto/32 :goto_39
+
+    nop
+
+    nop
+
+    :goto_3f
+    invoke-interface {p1}, Lngi;->h()[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    move-result-object p1
+
+    nop
+
+    :goto_40
+    goto/32 :goto_c
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_41
+    invoke-virtual {v0}, Lnna;->e()Lnnb;
+
+    move-result-object p1
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_2
+
+    nop
+
+    nop
+
+    :goto_42
+    invoke-interface {p1}, Lngi;->e()Ljava/lang/Integer;
+
+    move-result-object v2
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_27
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_43
+    if-nez v1, :cond_6
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_1c
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :cond_6
+    goto/32 :goto_2b
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_44
+    invoke-interface {p1}, Lngi;->d()Ljava/lang/Integer;
+
+    move-result-object v2
+
+    nop
+
+    nop
+
+    goto/32 :goto_1d
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_45
+    if-nez v1, :cond_7
+
+    nop
+
+    goto/32 :goto_11
+
+    nop
+
+    :cond_7
+    goto/32 :goto_3c
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_46
+    iput-object v1, v0, Lnna;->c:Ljava/lang/Integer;
+
+    nop
+
+    goto/32 :goto_b
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_47
+    invoke-interface {p1}, Lngi;->g()[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    move-result-object v1
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_48
+    goto/32 :goto_1e
+
+    nop
+
+    nop
+
+    :goto_49
+    invoke-static {v1, v2}, Ljava/util/Arrays;->equals([Ljava/lang/Object;[Ljava/lang/Object;)Z
+
+    move-result v1
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_d
+
+    nop
+
+    nop
+
+    :goto_4a
+    invoke-interface {p1}, Lngi;->g()[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    move-result-object v1
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_9
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_4b
+    check-cast v1, Lnnb;
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_4e
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_4c
+    invoke-interface {p1}, Lngi;->b()Ljava/lang/Integer;
+
+    move-result-object v2
+
+    nop
+
+    nop
+
+    goto/32 :goto_17
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_4d
+    iput-object v1, v0, Lnna;->e:Ljava/lang/Integer;
+
+    nop
+
+    goto/32 :goto_31
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_4e
+    iget-object v1, v1, Lnnb;->e:[Landroid/hardware/camera2/params/MeteringRectangle;
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    goto/32 :goto_34
+
+    nop
+
+    nop
+
+    nop
+
+    :goto_4f
+    goto/32 :goto_0
+.end method

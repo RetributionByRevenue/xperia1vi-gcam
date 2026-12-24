@@ -1,0 +1,13 @@
+# Signing keys
+keys/
+*.jks
+*.keystore
+
+# App data backups from the phone
+*.tgz
+
+# Photos: GPS metadata and a readable parcel label
+comparisons/
+
+# APKs (Google/BSG binaries)
+*.apk
