@@ -1,0 +1,2945 @@
+--- a/smali/hgo.smali
++++ b/smali/hgo.smali
+@@ -15102,2767 +15102,75 @@
+ .end method
+ 
+ .method public gawb_longexp_b()Lhia;
+-    .locals 9
++    .locals 1
+ 
+-    const v0, 0xa
+-
+-    const v1, 0x1f
+-
+-    add-int v0, v0, v1
+-
+-    rem-int v0, v0, v1
+-
+-    if-gtz v0, :cond_0
+-
+-    goto/32 :goto_18
+-
+-    :cond_0
+-    :goto_0
+-    goto/32 :goto_c
+-
+-    nop
+-
+-    nop
+-
+-    :goto_1
+-    const v5, 0x7f13045d
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_7
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_2
+-    const v4, 0x7f13045c
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_1
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_3
+-    const v5, 0x7f13045e
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_8
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_4
+-    return-object v0
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_5
+-    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+-
+-    move-result-object v4
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_13
+-
+-    nop
+-
+-    nop
+-
+-    :goto_6
+-    sget-object v3, Lhid;->gawb_off:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_2
+-
+-    nop
+-
+-    nop
+-
+-    :goto_7
+-    invoke-direct {v2, v3, v7, v4, v5}, Lhib;-><init>(Lhid;III)V
+-
+-    goto/32 :goto_9
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_8
+-    const v6, 0x7f13045f
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_14
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_9
+-    new-instance v3, Lhib;
+-
+-    nop
+-
+-    goto/32 :goto_d
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_a
+-    const v7, 0x7f080375
+-
+-    nop
+-
+-    goto/32 :goto_16
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_b
+-    const v4, 0x7f130461
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_f
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_c
+     sget-object v0, Lhic;->gawb_longexp_b:Lhic;
+ 
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_e
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_d
+-    sget-object v4, Lhid;->gawb_on:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_3
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_e
+-    sget-object v1, Lhid;->gawb_off:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_a
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_f
+-    invoke-static {v0, v1, v3, v4, v2}, Lhia;->a(Lhic;Lqbm;IILqbh;)Lhia;
++    invoke-static {v0}, Lcom/ColorMode;->row(Lhic;)Lhia;
+ 
+     move-result-object v0
+ 
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_4
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_10
+-    invoke-static {v2, v3}, Lqbh;->g(Ljava/lang/Object;Ljava/lang/Object;)Lqbh;
+-
+-    move-result-object v2
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_17
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_11
+-    new-instance v2, Lhib;
+-
+-    nop
+-
+-    goto/32 :goto_6
+-
+-    nop
+-
+-    nop
+-
+-    :goto_12
+-    const v8, 0x7f080376
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_5
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_13
+-    invoke-static/range {v1 .. v4}, Lqbm;->m(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lqbm;
+-
+-    move-result-object v1
+-
+-    nop
+-
+-    goto/32 :goto_11
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_14
+-    invoke-direct {v3, v4, v8, v5, v6}, Lhib;-><init>(Lhid;III)V
+-
+-    goto/32 :goto_10
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_15
+-    sget-object v3, Lhid;->gawb_on:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_12
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_16
+-    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+-
+-    move-result-object v2
+-
+-    nop
+-
+-    goto/32 :goto_15
+-
+-    nop
+-
+-    nop
+-
+-    :goto_17
+-    const v3, 0x7f130460
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_b
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_18
+-    goto/32 :goto_0
++    return-object v0
+ .end method
+ 
+ .method public gawb_longexp_f()Lhia;
+-    .locals 9
+-
+-    const v0, 0x15
+-
+-    const v1, 0x17
+-
+-    add-int v0, v0, v1
+-
+-    rem-int v0, v0, v1
+-
+-    if-gtz v0, :cond_0
+-
+-    goto/32 :goto_18
+-
+-    :cond_0
+-    :goto_0
+-    goto/32 :goto_e
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_1
+-    invoke-static {v0, v1, v3, v4, v2}, Lhia;->a(Lhic;Lqbm;IILqbh;)Lhia;
+-
+-    move-result-object v0
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_10
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_2
+-    sget-object v3, Lhid;->gawb_off:Lhid;
+-
+-    nop
+-
+-    goto/32 :goto_7
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_3
+-    const v4, 0x7f130461
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_1
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_4
+-    const v5, 0x7f13045d
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_8
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_5
+-    new-instance v3, Lhib;
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_16
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_6
+-    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+-
+-    move-result-object v2
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_b
+-
+-    nop
+-
+-    nop
+-
+-    :goto_7
+-    const v4, 0x7f13045c
+-
+-    nop
+-
+-    goto/32 :goto_4
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_8
+-    invoke-direct {v2, v3, v7, v4, v5}, Lhib;-><init>(Lhid;III)V
+-
+-    goto/32 :goto_5
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_9
+-    const v3, 0x7f130460
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_3
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_a
+-    sget-object v1, Lhid;->gawb_off:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_d
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_b
+-    sget-object v3, Lhid;->gawb_on:Lhid;
+-
+-    nop
+-
+-    goto/32 :goto_11
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_c
+-    invoke-static/range {v1 .. v4}, Lqbm;->m(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lqbm;
++    .locals 1
+ 
+-    move-result-object v1
+-
+-    nop
+-
+-    goto/32 :goto_13
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_d
+-    const v7, 0x7f080375
+-
+-    nop
+-
+-    goto/32 :goto_6
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_e
+     sget-object v0, Lhic;->gawb_longexp_f:Lhic;
+ 
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_a
+-
+-    nop
+-
+-    nop
+-
+-    nop
++    invoke-static {v0}, Lcom/ColorMode;->row(Lhic;)Lhia;
+ 
+-    :goto_f
+-    const v5, 0x7f13045e
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_12
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
++    move-result-object v0
+ 
+-    :goto_10
+     return-object v0
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_11
+-    const v8, 0x7f080376
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_15
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_12
+-    const v6, 0x7f13045f
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_14
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_13
+-    new-instance v2, Lhib;
+-
+-    nop
+-
+-    goto/32 :goto_2
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_14
+-    invoke-direct {v3, v4, v8, v5, v6}, Lhib;-><init>(Lhid;III)V
+-
+-    goto/32 :goto_17
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_15
+-    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+-
+-    move-result-object v4
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_c
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_16
+-    sget-object v4, Lhid;->gawb_on:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_f
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_17
+-    invoke-static {v2, v3}, Lqbh;->g(Ljava/lang/Object;Ljava/lang/Object;)Lqbh;
+-
+-    move-result-object v2
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_9
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_18
+-    goto/32 :goto_0
+ .end method
+ 
+ .method public gawb_photo_b()Lhia;
+-    .locals 9
+-
+-    const v0, 0xa
+-
+-    const v1, 0xa
+-
+-    add-int v0, v0, v1
+-
+-    rem-int v0, v0, v1
+-
+-    if-gtz v0, :cond_0
+-
+-    goto/32 :goto_18
+-
+-    :cond_0
+-    :goto_0
+-    goto/32 :goto_5
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_1
+-    const v5, 0x7f13045e
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_11
+-
+-    nop
+-
+-    nop
++    .locals 1
+ 
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_2
+-    const v8, 0x7f080376
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_7
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_3
+-    sget-object v3, Lhid;->gawb_off:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_f
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_4
+-    return-object v0
+-
+-    nop
+-
+-    nop
+-
+-    :goto_5
+     sget-object v0, Lhic;->gawb_photo_b:Lhic;
+ 
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_17
+-
+-    nop
+-
+-    nop
+-
+-    :goto_6
+-    invoke-static {v2, v3}, Lqbh;->g(Ljava/lang/Object;Ljava/lang/Object;)Lqbh;
+-
+-    move-result-object v2
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_c
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_7
+-    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+-
+-    move-result-object v4
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_b
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_8
+-    sget-object v3, Lhid;->gawb_on:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_2
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_9
+-    sget-object v4, Lhid;->gawb_on:Lhid;
+-
+-    nop
+-
+-    goto/32 :goto_1
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_a
+-    const v5, 0x7f13045d
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_12
+-
+-    nop
+-
+-    nop
+-
+-    :goto_b
+-    invoke-static/range {v1 .. v4}, Lqbm;->m(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lqbm;
+-
+-    move-result-object v1
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_10
+-
+-    nop
+-
+-    nop
+-
+-    :goto_c
+-    const v3, 0x7f130460
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_e
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_d
+-    new-instance v3, Lhib;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_9
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_e
+-    const v4, 0x7f130461
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_15
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_f
+-    const v4, 0x7f13045c
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_a
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_10
+-    new-instance v2, Lhib;
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_3
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_11
+-    const v6, 0x7f13045f
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_13
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_12
+-    invoke-direct {v2, v3, v7, v4, v5}, Lhib;-><init>(Lhid;III)V
+-
+-    goto/32 :goto_d
+-
+-    nop
+-
+-    nop
+-
+-    :goto_13
+-    invoke-direct {v3, v4, v8, v5, v6}, Lhib;-><init>(Lhid;III)V
+-
+-    goto/32 :goto_6
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_14
+-    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+-
+-    move-result-object v2
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_8
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_15
+-    invoke-static {v0, v1, v3, v4, v2}, Lhia;->a(Lhic;Lqbm;IILqbh;)Lhia;
++    invoke-static {v0}, Lcom/ColorMode;->row(Lhic;)Lhia;
+ 
+     move-result-object v0
+ 
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_4
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_16
+-    const v7, 0x7f080375
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_14
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_17
+-    sget-object v1, Lhid;->gawb_off:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_16
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_18
+-    goto/32 :goto_0
++    return-object v0
+ .end method
+ 
+ .method public gawb_photo_f()Lhia;
+-    .locals 9
+-
+-    const v0, 0x6
+-
+-    const v1, 0xa
+-
+-    add-int v0, v0, v1
+-
+-    rem-int v0, v0, v1
+-
+-    if-gtz v0, :cond_0
+-
+-    goto/32 :goto_18
+-
+-    :cond_0
+-    :goto_0
+-    goto/32 :goto_6
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_1
+-    new-instance v3, Lhib;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_4
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_2
+-    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+-
+-    move-result-object v4
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_b
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_3
+-    const v3, 0x7f130460
++    .locals 1
+ 
+-    nop
+-
+-    goto/32 :goto_8
+-
+-    nop
+-
+-    nop
+-
+-    :goto_4
+-    sget-object v4, Lhid;->gawb_on:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_5
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_5
+-    const v5, 0x7f13045e
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_16
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_6
+     sget-object v0, Lhic;->gawb_photo_f:Lhic;
+ 
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_14
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_7
+-    return-object v0
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_8
+-    const v4, 0x7f130461
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_a
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_9
+-    sget-object v3, Lhid;->gawb_on:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_12
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_a
+-    invoke-static {v0, v1, v3, v4, v2}, Lhia;->a(Lhic;Lqbm;IILqbh;)Lhia;
++    invoke-static {v0}, Lcom/ColorMode;->row(Lhic;)Lhia;
+ 
+     move-result-object v0
+ 
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_7
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_b
+-    invoke-static/range {v1 .. v4}, Lqbm;->m(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lqbm;
+-
+-    move-result-object v1
+-
+-    nop
+-
+-    goto/32 :goto_c
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_c
+-    new-instance v2, Lhib;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_d
+-
+-    nop
+-
+-    nop
+-
+-    :goto_d
+-    sget-object v3, Lhid;->gawb_off:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_15
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_e
+-    invoke-direct {v2, v3, v7, v4, v5}, Lhib;-><init>(Lhid;III)V
+-
+-    goto/32 :goto_1
+-
+-    nop
+-
+-    nop
+-
+-    :goto_f
+-    invoke-static {v2, v3}, Lqbh;->g(Ljava/lang/Object;Ljava/lang/Object;)Lqbh;
+-
+-    move-result-object v2
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_3
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_10
+-    invoke-direct {v3, v4, v8, v5, v6}, Lhib;-><init>(Lhid;III)V
+-
+-    goto/32 :goto_f
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_11
+-    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+-
+-    move-result-object v2
+-
+-    nop
+-
+-    goto/32 :goto_9
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_12
+-    const v8, 0x7f080376
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_2
+-
+-    nop
+-
+-    nop
+-
+-    :goto_13
+-    const v5, 0x7f13045d
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_e
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_14
+-    sget-object v1, Lhid;->gawb_off:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_17
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_15
+-    const v4, 0x7f13045c
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_13
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_16
+-    const v6, 0x7f13045f
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_10
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_17
+-    const v7, 0x7f080375
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_11
+-
+-    nop
+-
+-    nop
+-
+-    :goto_18
+-    goto/32 :goto_0
++    return-object v0
+ .end method
+ 
+ .method public gawb_portrait_b()Lhia;
+-    .locals 9
+-
+-    const v0, 0x7
+-
+-    const v1, 0x15
+-
+-    add-int v0, v0, v1
+-
+-    rem-int v0, v0, v1
+-
+-    if-gtz v0, :cond_0
+-
+-    goto/32 :goto_18
+-
+-    :cond_0
+-    :goto_0
+-    goto/32 :goto_12
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_1
+-    const v5, 0x7f13045d
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_f
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_2
+-    const v3, 0x7f130460
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_4
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_3
+-    const v5, 0x7f13045e
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_10
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_4
+-    const v4, 0x7f130461
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_15
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_5
+-    new-instance v3, Lhib;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_d
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_6
+-    const v7, 0x7f080375
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_a
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_7
+-    invoke-static {v2, v3}, Lqbh;->g(Ljava/lang/Object;Ljava/lang/Object;)Lqbh;
+-
+-    move-result-object v2
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_2
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_8
+-    return-object v0
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_9
+-    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+-
+-    move-result-object v4
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_c
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_a
+-    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+-
+-    move-result-object v2
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_17
++    .locals 1
+ 
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_b
+-    const v8, 0x7f080376
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_9
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_c
+-    invoke-static/range {v1 .. v4}, Lqbm;->m(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lqbm;
+-
+-    move-result-object v1
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_13
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_d
+-    sget-object v4, Lhid;->gawb_on:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_3
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_e
+-    sget-object v1, Lhid;->gawb_off:Lhid;
+-
+-    nop
+-
+-    goto/32 :goto_6
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_f
+-    invoke-direct {v2, v3, v7, v4, v5}, Lhib;-><init>(Lhid;III)V
+-
+-    goto/32 :goto_5
+-
+-    nop
+-
+-    nop
+-
+-    :goto_10
+-    const v6, 0x7f13045f
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_14
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_11
+-    const v4, 0x7f13045c
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_1
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_12
+     sget-object v0, Lhic;->gawb_portrait_b:Lhic;
+ 
+-    nop
+-
+-    goto/32 :goto_e
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_13
+-    new-instance v2, Lhib;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_16
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_14
+-    invoke-direct {v3, v4, v8, v5, v6}, Lhib;-><init>(Lhid;III)V
+-
+-    goto/32 :goto_7
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_15
+-    invoke-static {v0, v1, v3, v4, v2}, Lhia;->a(Lhic;Lqbm;IILqbh;)Lhia;
++    invoke-static {v0}, Lcom/ColorMode;->row(Lhic;)Lhia;
+ 
+     move-result-object v0
+ 
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_8
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_16
+-    sget-object v3, Lhid;->gawb_off:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_11
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_17
+-    sget-object v3, Lhid;->gawb_on:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_b
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_18
+-    goto/32 :goto_0
++    return-object v0
+ .end method
+ 
+ .method public gawb_portrait_f()Lhia;
+-    .locals 9
+-
+-    const v0, 0xb
+-
+-    const v1, 0xc
+-
+-    add-int v0, v0, v1
+-
+-    rem-int v0, v0, v1
+-
+-    if-gtz v0, :cond_0
+-
+-    goto/32 :goto_18
+-
+-    :cond_0
+-    :goto_0
+-    goto/32 :goto_10
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_1
+-    const v3, 0x7f130460
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_12
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_2
+-    invoke-static {v2, v3}, Lqbh;->g(Ljava/lang/Object;Ljava/lang/Object;)Lqbh;
+-
+-    move-result-object v2
+-
+-    nop
+-
+-    goto/32 :goto_1
+-
+-    nop
+-
+-    nop
+-
+-    :goto_3
+-    invoke-direct {v3, v4, v8, v5, v6}, Lhib;-><init>(Lhid;III)V
+-
+-    goto/32 :goto_2
+-
+-    nop
+-
+-    nop
+-
+-    :goto_4
+-    const v4, 0x7f13045c
+-
+-    nop
+-
+-    goto/32 :goto_16
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_5
+-    const v5, 0x7f13045e
+-
+-    nop
+-
+-    nop
++    .locals 1
+ 
+-    goto/32 :goto_13
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_6
+-    sget-object v1, Lhid;->gawb_off:Lhid;
+-
+-    nop
+-
+-    goto/32 :goto_11
+-
+-    nop
+-
+-    nop
+-
+-    :goto_7
+-    return-object v0
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_8
+-    const v8, 0x7f080376
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_14
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_9
+-    new-instance v3, Lhib;
+-
+-    nop
+-
+-    goto/32 :goto_17
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_a
+-    invoke-direct {v2, v3, v7, v4, v5}, Lhib;-><init>(Lhid;III)V
+-
+-    goto/32 :goto_9
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_b
+-    sget-object v3, Lhid;->gawb_on:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_8
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_c
+-    invoke-static/range {v1 .. v4}, Lqbm;->m(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lqbm;
+-
+-    move-result-object v1
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_e
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_d
+-    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+-
+-    move-result-object v2
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_b
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_e
+-    new-instance v2, Lhib;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_15
+-
+-    nop
+-
+-    nop
+-
+-    :goto_f
+-    invoke-static {v0, v1, v3, v4, v2}, Lhia;->a(Lhic;Lqbm;IILqbh;)Lhia;
+-
+-    move-result-object v0
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_7
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_10
+     sget-object v0, Lhic;->gawb_portrait_f:Lhic;
+ 
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_6
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_11
+-    const v7, 0x7f080375
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_d
+-
+-    nop
+-
+-    nop
+-
+-    :goto_12
+-    const v4, 0x7f130461
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_f
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_13
+-    const v6, 0x7f13045f
+-
+-    nop
+-
+-    goto/32 :goto_3
++    invoke-static {v0}, Lcom/ColorMode;->row(Lhic;)Lhia;
+ 
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_14
+-    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+-
+-    move-result-object v4
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_c
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_15
+-    sget-object v3, Lhid;->gawb_off:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_4
+-
+-    nop
+-
+-    nop
+-
+-    :goto_16
+-    const v5, 0x7f13045d
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_a
+-
+-    nop
+-
+-    nop
+-
+-    :goto_17
+-    sget-object v4, Lhid;->gawb_on:Lhid;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_5
+-
+-    nop
+-
+-    nop
+-
+-    nop
++    move-result-object v0
+ 
+-    :goto_18
+-    goto/32 :goto_0
++    return-object v0
+ .end method
+ 
+ .method public sessions()Lhia;
+--- a/smali/hhu.smali
++++ b/smali/hhu.smali
+@@ -789,7 +789,7 @@
+     nop
+ 
+     :goto_17
+-    sget-object v5, Liqe;->gawb_portrait_b:Liqy;
++    sget-object v5, Liqe;->gawb_photo_b:Liqy;
+ 
+     nop
+ 
+@@ -1974,6 +1974,10 @@
+     nop
+ 
+     :goto_56
++    invoke-static {}, Lcom/ColorMode;->map()Lqaw;
++
++    move-result-object v5
++
+     iput-object v5, v0, Lhhu;->gawb:Lpys;
+ 
+     nop
+@@ -4377,7 +4381,7 @@
+     nop
+ 
+     :goto_d4
+-    sget-object v5, Liqe;->gawb_photo_f:Liqy;
++    sget-object v5, Liqe;->gawb_photo_b:Liqy;
+ 
+     nop
+ 
+@@ -6080,7 +6084,7 @@
+     nop
+ 
+     :goto_12f
+-    sget-object v5, Liqe;->gawb_longexp_f:Liqy;
++    sget-object v5, Liqe;->gawb_photo_b:Liqy;
+ 
+     nop
+ 
+@@ -6160,7 +6164,7 @@
+     nop
+ 
+     :goto_133
+-    sget-object v5, Liqe;->gawb_portrait_f:Liqy;
++    sget-object v5, Liqe;->gawb_photo_b:Liqy;
+ 
+     nop
+ 
+@@ -6694,7 +6698,7 @@
+     nop
+ 
+     :goto_14f
+-    sget-object v5, Liqe;->gawb_longexp_b:Liqy;
++    sget-object v5, Liqe;->gawb_photo_b:Liqy;
+ 
+     nop
+ 
+--- a/smali/iqe.smali
++++ b/smali/iqe.smali
+@@ -1579,7 +1579,7 @@
+     nop
+ 
+     :goto_54
+-    const-string v1, "gawb_photo_b"
++    const-string v1, "color_mode_key"
+ 
+     nop
+ 
+--- a/smali/qyv.smali
++++ b/smali/qyv.smali
+@@ -80277,6 +80277,18 @@
+ .end method
+ 
+ .method public final n(Lnxj;)Lcom/google/googlex/gcam/AwbInfo;
++    .locals 1
++
++    invoke-virtual {p0, p1}, Lqyv;->awbInfo(Lnxj;)Lcom/google/googlex/gcam/AwbInfo;
++
++    move-result-object v0
++
++    invoke-static {v0, p1}, Lcom/ColorMode;->apply(Lcom/google/googlex/gcam/AwbInfo;Lnxj;)V
++
++    return-object v0
++.end method
++
++.method public final awbInfo(Lnxj;)Lcom/google/googlex/gcam/AwbInfo;
+     .locals 7
+ 
+     const v0, 0x8
+--- a/smali/hgx$1.smali
++++ b/smali/hgx$1.smali
+@@ -128,7 +128,7 @@
+     nop
+ 
+     :goto_3
+-    sput p1, Lcom/FixBSG;->sGAWB_photo_b:I
++    sput p1, Lcom/ColorMode;->unused:I
+ 
+     nop
+ 
+--- a/smali/hgx$2.smali
++++ b/smali/hgx$2.smali
+@@ -71,7 +71,7 @@
+     nop
+ 
+     :goto_0
+-    sput p1, Lcom/FixBSG;->sGAWB_portrait_b:I
++    sput p1, Lcom/ColorMode;->unused:I
+ 
+     nop
+ 
+--- a/smali/hgx$3.smali
++++ b/smali/hgx$3.smali
+@@ -132,7 +132,7 @@
+     nop
+ 
+     :goto_3
+-    sput p1, Lcom/FixBSG;->sGAWB_longexp_b:I
++    sput p1, Lcom/ColorMode;->unused:I
+ 
+     nop
+ 
+--- a/smali/hgx$4.smali
++++ b/smali/hgx$4.smali
+@@ -124,7 +124,7 @@
+     nop
+ 
+     :goto_3
+-    sput p1, Lcom/FixBSG;->sGAWB_photo_f:I
++    sput p1, Lcom/ColorMode;->unused:I
+ 
+     nop
+ 
+--- a/smali/hgx$5.smali
++++ b/smali/hgx$5.smali
+@@ -115,7 +115,7 @@
+     nop
+ 
+     :goto_2
+-    sput p1, Lcom/FixBSG;->sGAWB_portrait_f:I
++    sput p1, Lcom/ColorMode;->unused:I
+ 
+     nop
+ 
+--- a/smali/hgx$6.smali
++++ b/smali/hgx$6.smali
+@@ -104,7 +104,7 @@
+     nop
+ 
+     :goto_1
+-    sput p1, Lcom/FixBSG;->sGAWB_longexp_f:I
++    sput p1, Lcom/ColorMode;->unused:I
+ 
+     nop
+ 

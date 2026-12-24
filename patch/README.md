@@ -34,7 +34,16 @@ CAMERA_ERROR until the app is restarted. Qualcomm/Pixel HALs ignore the bad valu
    - lens_bl_key = 0 (lens blacklist: hides camera 0, which duplicates camera 2; without it
      the app doesn't offer the 1.0x lens)
 
-Patches 3 to 5 are in MGC_8.1.101_A9_GV2b_snap_xperia1vi-2.apk, built on top of the
+6. color-mode/ (color-mode.patch + new smali/com/ColorMode.smali): replaces the GOOGLE AWB
+   row in the options menu with COLOR MODE, stored in color_mode_key for all modes and
+   lenses. qyv.n() is wrapped so each shot's AwbInfo color matrix is set per mode:
+   - 0 Rich: unchanged, uses the lens's Color Transform setting
+   - 1 Natural: the frame's COLOR_CORRECTION_TRANSFORM
+   - 2 Vivid: the same matrix with 1.4x saturation (Rec. 709 luma, greys unchanged)
+   color-mode/edit_strings.py adds the menu text to resources.arsc by repointing unused
+   string IDs (0x7f130539 to 0x7f130540) and hide_gawb_title.
+
+Patches 3 to 6 are in MGC_8.1.101_A9_GV2b_snap_xperia1vi-3.apk, built on top of the
 ctrlmode-fix APK.
 
 Signed with uber-apk-signer 1.3.0 debug key (zipalign + v1/v2/v3).

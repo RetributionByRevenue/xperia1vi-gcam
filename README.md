@@ -3,7 +3,7 @@
 Google Camera (GCam) 8.1.101, specialized for Sony's camera firmware on the
 Xperia 1 VI (model SOG13). Based on BSG's MGC mod.
 
-**[Download the APK](https://github.com/RetributionByRevenue/xperia1vi-gcam/releases/download/v8.1.101-xperia1vi-2/MGC_8.1.101_A9_GV2b_snap_xperia1vi-2.apk)** (85 MB)
+**[Download the APK](https://github.com/RetributionByRevenue/xperia1vi-gcam/releases/download/v8.1.101-xperia1vi-3/MGC_8.1.101_A9_GV2b_snap_xperia1vi-3.apk)** (85 MB)
 
 ## Compatibility
 
@@ -21,7 +21,7 @@ Xperia 1 VI (model SOG13). Based on BSG's MGC mod.
 Or from a computer with USB debugging turned on:
 
 ```bash
-adb install -r MGC_8.1.101_A9_GV2b_snap_xperia1vi-2.apk
+adb install -r MGC_8.1.101_A9_GV2b_snap_xperia1vi-3.apk
 ```
 
 ### "App not installed" or a signature error
@@ -32,25 +32,36 @@ Uninstalling deletes that app's settings, but not your photos.
 
 ## Make it yours
 
-The app starts with these settings. They're only a starting point, so try the
-alternatives and change them to your liking:
+These are only starting points, so try the alternatives and change them to your
+liking. The app remembers your choices, and updates keep them.
 
-| Setting | Starts as | Where to change it |
-|---|---|---|
-| Photo shape | 16:9, fills more of the screen | Arrow at the top of the viewfinder, then scroll to the ratio option |
-| Color on the 1.0x lens | "Fix Standart": richer, warmer color, with slightly yellow-green whites | Arrow at the top > gear icon > **Modules** > **Back (1.0)** > **Color Transform** |
+### Color mode
 
-For more neutral whites, set **Color Transform** to **OFF**. Color is a matter of
-taste and depends on the light, so compare a few options on your own photos.
+![The same scene in Natural, Rich and Vivid](docs/color-modes.jpg)
 
-The app remembers your choices, and updates keep them.
+Tap the arrow at the top of the viewfinder, scroll to **COLOR MODE** and pick one:
+
+- **Natural:** the camera's own color, with the most neutral whites.
+- **Rich** (starting choice): warmer, with slightly yellow-green whites on the 1.0x lens.
+- **Vivid:** the camera's own color with stronger saturation.
+
+The mode applies from the next photo. The viewfinder doesn't preview it, so compare
+the saved photos. Color depends on the light and on taste.
+
+To fine-tune **Rich** for the 1.0x lens, tap the arrow, then the gear icon >
+**Modules** > **Back (1.0)** > **Color Transform**.
+
+### Photo shape
+
+Photos start as 16:9, which fills more of the screen. To change it, tap the arrow at
+the top and scroll to **RATIO**.
 
 ## Check your download
 
 SHA-256:
 
 ```
-0a72dd778dd443d618eccb937086eb56350fe18b5c71390822ffb93ad8b0a6cd
+c6b6ece88fe4df945ece1617d11e90a5d19a4a6aab23047ccc0106d7e3ad60a2
 ```
 
 The APK is signed with a generic Android debug key, so the signature doesn't prove
@@ -58,6 +69,7 @@ who built it. Only install it from this repo, and compare the checksum.
 
 ## Repo contents
 
+- `docs/`: pictures used on this page
 - `patch/`: the code changes in this build ([details](patch/README.md))
 - `scripts/`: test scripts, written for one setup and need editing to run elsewhere
 
