@@ -26,7 +26,15 @@ CAMERA_ERROR until the app is restarted. Qualcomm/Pixel HALs ignore the bad valu
 4. smali/efn.smali (disable-dsp.patch), a()Z: always returns false, so HDR+ runs on the
    CPU. Opening a DSP session crashes in libcdsprpc.so (pack_proc_shared_buf_params).
 
-Patches 3 and 4 are in MGC_8.1.101_A9_GV2b_snap_xperia1vi.apk, built on top of the
+5. New smali/com/DefaultSettings.smali, called at the start of CameraApp.onCreate()
+   (default-settings.patch): writes these preferences only when they have no stored value,
+   so the user's own choices are kept.
+   - key_aspect_ratio = 0 (16:9)
+   - c_t_key_2 = 1 (Color Transform "Fix Standart" for camera 2, the main 1.0x lens)
+   - lens_bl_key = 0 (lens blacklist: hides camera 0, which duplicates camera 2; without it
+     the app doesn't offer the 1.0x lens)
+
+Patches 3 to 5 are in MGC_8.1.101_A9_GV2b_snap_xperia1vi-2.apk, built on top of the
 ctrlmode-fix APK.
 
 Signed with uber-apk-signer 1.3.0 debug key (zipalign + v1/v2/v3).

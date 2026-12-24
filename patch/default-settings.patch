@@ -1,0 +1,11 @@
+--- a/smali/com/google/android/apps/camera/legacy/app/app/CameraApp.smali
++++ b/smali/com/google/android/apps/camera/legacy/app/app/CameraApp.smali
+@@ -3764,6 +3764,8 @@
+ .method public final onCreate()V
+     .locals 8
+ 
++    invoke-static/range {p0 .. p0}, Lcom/DefaultSettings;->apply(Landroid/content/Context;)V
++
+     const v0, 0x13
+ 
+     const v1, 0xe

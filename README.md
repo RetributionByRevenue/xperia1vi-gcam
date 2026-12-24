@@ -3,7 +3,7 @@
 Google Camera (GCam) 8.1.101, specialized for Sony's camera firmware on the
 Xperia 1 VI (model SOG13). Based on BSG's MGC mod.
 
-**[Download the APK](https://github.com/RetributionByRevenue/xperia1vi-gcam/releases/download/v8.1.101-xperia1vi/MGC_8.1.101_A9_GV2b_snap_xperia1vi.apk)** (85 MB)
+**[Download the APK](https://github.com/RetributionByRevenue/xperia1vi-gcam/releases/download/v8.1.101-xperia1vi-2/MGC_8.1.101_A9_GV2b_snap_xperia1vi-2.apk)** (85 MB)
 
 ## Compatibility
 
@@ -21,7 +21,7 @@ Xperia 1 VI (model SOG13). Based on BSG's MGC mod.
 Or from a computer with USB debugging turned on:
 
 ```bash
-adb install -r MGC_8.1.101_A9_GV2b_snap_xperia1vi.apk
+adb install -r MGC_8.1.101_A9_GV2b_snap_xperia1vi-2.apk
 ```
 
 ### "App not installed" or a signature error
@@ -30,12 +30,27 @@ Another app with the package name `org.codeaurora.snapcam` is probably installed
 Uninstall it first, then try again.
 Uninstalling deletes that app's settings, but not your photos.
 
+## Make it yours
+
+The app starts with these settings. They're only a starting point, so try the
+alternatives and change them to your liking:
+
+| Setting | Starts as | Where to change it |
+|---|---|---|
+| Photo shape | 16:9, fills more of the screen | Arrow at the top of the viewfinder, then scroll to the ratio option |
+| Color on the 1.0x lens | "Fix Standart": richer, warmer color, with slightly yellow-green whites | Arrow at the top > gear icon > **Modules** > **Back (1.0)** > **Color Transform** |
+
+For more neutral whites, set **Color Transform** to **OFF**. Color is a matter of
+taste and depends on the light, so compare a few options on your own photos.
+
+The app remembers your choices, and updates keep them.
+
 ## Check your download
 
 SHA-256:
 
 ```
-1861c9579d6aba993bf52df225ae862b03cb050dffcb623c293789ac1c6c09b2
+0a72dd778dd443d618eccb937086eb56350fe18b5c71390822ffb93ad8b0a6cd
 ```
 
 The APK is signed with a generic Android debug key, so the signature doesn't prove
