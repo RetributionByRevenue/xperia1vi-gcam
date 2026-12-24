@@ -1,0 +1,22 @@
+--- a/smali/qyv.smali
++++ b/smali/qyv.smali
+@@ -13447,7 +13447,7 @@
+     nop
+ 
+     :goto_12f
+-    aput v0, v3, v9
++    aput v4, v3, v9
+ 
+     nop
+ 
+@@ -83792,6 +83792,10 @@
+     :goto_2d
+     float-to-long v9, v1
+ 
++    invoke-static {v9, v10, v0}, Lcom/ExposureLimit;->clamp(JLnrz;)J
++
++    move-result-wide v9
++
+     nop
+ 
+     nop

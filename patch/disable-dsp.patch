@@ -1,0 +1,110 @@
+--- a/smali/efn.smali
++++ b/smali/efn.smali
+@@ -153,105 +153,11 @@
+ .end method
+ 
+ .method public static a()Z
+-    .locals 2
++    .locals 1
+ 
+-    const v0, 0x2
++    const/4 v0, 0x0
+ 
+-    const v1, 0x2
+-
+-    add-int v0, v0, v1
+-
+-    rem-int v0, v0, v1
+-
+-    if-gtz v0, :cond_0
+-
+-    goto/32 :goto_6
+-
+-    :cond_0
+-    :goto_0
+-    goto/32 :goto_5
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_1
+-    invoke-direct {v0, v1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+-
+-    goto/32 :goto_2
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_2
+-    invoke-virtual {v0}, Ljava/io/File;->canRead()Z
+-
+-    move-result v0
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_3
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_3
+     return v0
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_4
+-    const-string v1, "/dev/adsprpc-smd"
+-
+-    nop
+-
+-    goto/32 :goto_1
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_5
+-    new-instance v0, Ljava/io/File;
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    goto/32 :goto_4
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    nop
+-
+-    :goto_6
+-    goto/32 :goto_0
+ .end method
+ 
+ 

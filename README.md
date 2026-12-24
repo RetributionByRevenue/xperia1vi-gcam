@@ -3,7 +3,7 @@
 Google Camera (GCam) 8.1.101, specialized for Sony's camera firmware on the
 Xperia 1 VI (model SOG13). Based on BSG's MGC mod.
 
-**[Download the APK](https://github.com/RetributionByRevenue/xperia1vi-gcam/releases/download/v8.1.101-ctrlmode-fix/MGC_8.1.101_A9_GV2b_snap_ctrlmode-fix.apk)** (85 MB)
+**[Download the APK](https://github.com/RetributionByRevenue/xperia1vi-gcam/releases/download/v8.1.101-xperia1vi/MGC_8.1.101_A9_GV2b_snap_xperia1vi.apk)** (85 MB)
 
 ## Compatibility
 
@@ -21,7 +21,7 @@ Xperia 1 VI (model SOG13). Based on BSG's MGC mod.
 Or from a computer with USB debugging turned on:
 
 ```bash
-adb install MGC_8.1.101_A9_GV2b_snap_ctrlmode-fix.apk
+adb install -r MGC_8.1.101_A9_GV2b_snap_xperia1vi.apk
 ```
 
 ### "App not installed" or a signature error
@@ -35,7 +35,7 @@ Uninstalling deletes that app's settings, but not your photos.
 SHA-256:
 
 ```
-741a715cb99f90ed2840c4c63f7b932463f4c07afcab124245d510760eb0c10a
+1861c9579d6aba993bf52df225ae862b03cb050dffcb623c293789ac1c6c09b2
 ```
 
 The APK is signed with a generic Android debug key, so the signature doesn't prove
