@@ -1,6 +1,7 @@
 # GCam for the Sony Xperia 1 VI
 
-Google Camera 8.1.101 for the Xperia 1 VI, based on BSG's MGC mod.
+Google Camera (GCam) 8.1.101, specialized for Sony's camera firmware on the
+Xperia 1 VI (model SOG13). Based on BSG's MGC mod.
 
 **[Download the APK](https://github.com/RetributionByRevenue/xperia1vi-gcam/releases/download/v8.1.101-ctrlmode-fix/MGC_8.1.101_A9_GV2b_snap_ctrlmode-fix.apk)** (85 MB)
 
